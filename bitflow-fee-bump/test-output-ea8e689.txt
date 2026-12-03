@@ -1,0 +1,195 @@
+npm notice run bitflow-market-maker-public@0.1.0 npx
+npm notice run 'vitest' run test/feeBumpDeadline.test.ts --reporter=verbose
+
+ RUN  v4.1.12 /tmp/bitflow-prefix
+
+stdout | test/feeBumpDeadline.test.ts
+◇ injected env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+
+{"level":30,"time":1795089600000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] add-liquidity broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1795089722000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] add-liquidity still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1795089844000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] add-liquidity still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1795090027000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] add-liquidity still pending; replace-by-fee attempt 3 new_fee=0.15"}
+{"level":30,"time":1795089600000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000005 fee=0.05"}
+{"level":30,"time":1795089722000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1795089844000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1795090027000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap still pending; replace-by-fee attempt 3 new_fee=0.15"}
+{"level":30,"time":1795089600000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] withdraw-small broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000009 fee=0.05"}
+{"level":30,"time":1795089722000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] withdraw-small still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1795089844000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] withdraw-small still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1795090027000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] withdraw-small still pending; replace-by-fee attempt 3 new_fee=0.15"}
+{"level":30,"time":1795089600000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] withdraw-large broadcast tx=0x000000000000000000000000000000000000000000000000000000000000000d fee=0.05"}
+{"level":30,"time":1795089722000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] withdraw-large still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1795089844000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] withdraw-large still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1795090027000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] withdraw-large still pending; replace-by-fee attempt 3 new_fee=0.15"}
+{"level":30,"time":1795089600000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap-rbf-race broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000011 fee=0.05"}
+{"level":30,"time":1795089722000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap-rbf-race still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":40,"time":1795089722000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap-rbf-race replace-by-fee resubmit failed error=\"nonce already used\"; re-checking prior txs"}
+{"level":30,"time":1795089600000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap-rpc-down broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000012 fee=0.05"}
+{"level":30,"time":1795089722000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap-rpc-down still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1795089844000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap-rpc-down still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1795090027000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap-rpc-down still pending; replace-by-fee attempt 3 new_fee=0.15"}
+{"level":30,"time":1795089600000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap-cap broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000016 fee=0.05"}
+{"level":30,"time":1795089722000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap-cap still pending; replace-by-fee attempt 1 new_fee=0.06"}
+{"level":30,"time":1795089600000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap-clamp broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000018 fee=0.06"}
+{"level":30,"time":1795089600000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap-slow-chain broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000019 fee=0.05"}
+{"level":30,"time":1795089722000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap-slow-chain still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1795089600000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap-skewed-clock broadcast tx=0x000000000000000000000000000000000000000000000000000000000000001b fee=0.05"}
+{"level":30,"time":1795089600000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap-lagging-chain broadcast tx=0x000000000000000000000000000000000000000000000000000000000000001c fee=0.05"}
+{"level":30,"time":1795089722000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap-lagging-chain still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1795089844000,"pid":6624,"hostname":"runtime-okhojjypgpaairtz-6dcf4dd985-szb4w","msg":"[wallet] swap-lagging-chain still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+ × test/feeBumpDeadline.test.ts > add-liquidity > signs a fresh deadline on the original and all three fee bumps 21ms
+   → expected { type: 'some', value: { …(2) } } to deeply equal { type: 'some', value: { …(2) } }
+ × test/feeBumpDeadline.test.ts > swap > signs a fresh deadline on the original and all three fee bumps 9ms
+   → expected { type: 10, …(1) } to deeply equal { type: 10, …(1) }
+ × test/feeBumpDeadline.test.ts > withdrawals > a small withdrawal (one bin) signs a fresh deadline on every bump 8ms
+   → expected { type: 'some', value: { …(2) } } to deeply equal { type: 'some', value: { …(2) } }
+ × test/feeBumpDeadline.test.ts > withdrawals > a large withdrawal (40 bins) signs a fresh deadline on every bump 15ms
+   → expected { type: 'some', value: { …(2) } } to deeply equal { type: 'some', value: { …(2) } }
+ ✓ test/feeBumpDeadline.test.ts > terminal outcomes > the original confirming while a bump is in flight yields one success 3ms
+ ✓ test/feeBumpDeadline.test.ts > terminal outcomes > a status lookup failure is treated as pending and still yields one outcome 6ms
+ ✓ test/feeBumpDeadline.test.ts > terminal outcomes > cap exhaustion stops at the cap without a duplicate outcome 5ms
+ ✓ test/feeBumpDeadline.test.ts > terminal outcomes > a base fee above the cap is clamped on the first broadcast 3ms
+ ✓ test/feeBumpDeadline.test.ts > the deadline window versus the confirmation window > a tx mined just after the confirmation window is already past its deadline 3ms
+ ✓ test/feeBumpDeadline.test.ts > clock skew between wall time and chain time > a chain clock ahead of the host rejects every signature: the fix cannot compensate 1ms
+ × test/feeBumpDeadline.test.ts > clock skew between wall time and chain time > a chain clock behind the host is harmless 6ms
+   → expected { ok: false, …(4) } to match object { ok: false, status: 'timeout', …(1) }
+(2 matching properties omitted from actual)
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 5 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/feeBumpDeadline.test.ts > add-liquidity > signs a fresh deadline on the original and all three fee bumps
+AssertionError: expected { type: 'some', value: { …(2) } } to deeply equal { type: 'some', value: { …(2) } }
+
+- Expected
++ Received
+
+  {
+    "type": "some",
+    "value": {
+      "type": "uint",
+-     "value": 1795089842n,
++     "value": 1795089720n,
+    },
+  }
+
+ ❯ expectOriginalPlusThreeBumps test/feeBumpDeadline.test.ts:227:25
+    225|   expect(signs.map((s) => s.fee)).toEqual([50_000n, 75_000n, 112_500n,…
+    226|   for (const s of signs) {
+    227|     expect(s.args[idx]).toEqual(cv.someCV(cv.uintCV(expectedDeadline(s…
+       |                         ^
+    228|     // Deadline strictly in the future at the moment of signing.
+    229|     expect(expectedDeadline(s.atMs)).toBeGreaterThan(Math.floor(s.atMs…
+ ❯ test/feeBumpDeadline.test.ts:250:5
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/5]⎯
+
+ FAIL  test/feeBumpDeadline.test.ts > swap > signs a fresh deadline on the original and all three fee bumps
+AssertionError: expected { type: 10, …(1) } to deeply equal { type: 10, …(1) }
+
+- Expected
++ Received
+
+  {
+    "type": 10,
+    "value": {
+      "type": 1,
+-     "value": 1795089842n,
++     "value": 1795089720n,
+    },
+  }
+
+ ❯ expectOriginalPlusThreeBumps test/feeBumpDeadline.test.ts:227:25
+    225|   expect(signs.map((s) => s.fee)).toEqual([50_000n, 75_000n, 112_500n,…
+    226|   for (const s of signs) {
+    227|     expect(s.args[idx]).toEqual(cv.someCV(cv.uintCV(expectedDeadline(s…
+       |                         ^
+    228|     // Deadline strictly in the future at the moment of signing.
+    229|     expect(expectedDeadline(s.atMs)).toBeGreaterThan(Math.floor(s.atMs…
+ ❯ test/feeBumpDeadline.test.ts:262:5
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/5]⎯
+
+ FAIL  test/feeBumpDeadline.test.ts > withdrawals > a small withdrawal (one bin) signs a fresh deadline on every bump
+AssertionError: expected { type: 'some', value: { …(2) } } to deeply equal { type: 'some', value: { …(2) } }
+
+- Expected
++ Received
+
+  {
+    "type": "some",
+    "value": {
+      "type": "uint",
+-     "value": 1795089842n,
++     "value": 1795089720n,
+    },
+  }
+
+ ❯ expectOriginalPlusThreeBumps test/feeBumpDeadline.test.ts:227:25
+    225|   expect(signs.map((s) => s.fee)).toEqual([50_000n, 75_000n, 112_500n,…
+    226|   for (const s of signs) {
+    227|     expect(s.args[idx]).toEqual(cv.someCV(cv.uintCV(expectedDeadline(s…
+       |                         ^
+    228|     // Deadline strictly in the future at the moment of signing.
+    229|     expect(expectedDeadline(s.atMs)).toBeGreaterThan(Math.floor(s.atMs…
+ ❯ test/feeBumpDeadline.test.ts:274:5
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/5]⎯
+
+ FAIL  test/feeBumpDeadline.test.ts > withdrawals > a large withdrawal (40 bins) signs a fresh deadline on every bump
+AssertionError: expected { type: 'some', value: { …(2) } } to deeply equal { type: 'some', value: { …(2) } }
+
+- Expected
++ Received
+
+  {
+    "type": "some",
+    "value": {
+      "type": "uint",
+-     "value": 1795089842n,
++     "value": 1795089720n,
+    },
+  }
+
+ ❯ expectOriginalPlusThreeBumps test/feeBumpDeadline.test.ts:227:25
+    225|   expect(signs.map((s) => s.fee)).toEqual([50_000n, 75_000n, 112_500n,…
+    226|   for (const s of signs) {
+    227|     expect(s.args[idx]).toEqual(cv.someCV(cv.uintCV(expectedDeadline(s…
+       |                         ^
+    228|     // Deadline strictly in the future at the moment of signing.
+    229|     expect(expectedDeadline(s.atMs)).toBeGreaterThan(Math.floor(s.atMs…
+ ❯ test/feeBumpDeadline.test.ts:284:5
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/5]⎯
+
+ FAIL  test/feeBumpDeadline.test.ts > clock skew between wall time and chain time > a chain clock behind the host is harmless
+AssertionError: expected { ok: false, …(4) } to match object { ok: false, status: 'timeout', …(1) }
+(2 matching properties omitted from actual)
+
+- Expected
++ Received
+
+  {
+-   "bumps": 3,
++   "bumps": 2,
+    "ok": false,
+-   "status": "timeout",
++   "status": "abort_by_response",
+  }
+
+ ❯ test/feeBumpDeadline.test.ts:404:17
+    402|       'swap-lagging-chain',
+    403|     );
+    404|     expect(res).toMatchObject({ ok: false, status: 'timeout', bumps: 3…
+       |                 ^
+    405|     expect(signs).toHaveLength(4);
+    406|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/5]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  5 failed | 6 passed (11)
+   Start at  10:06:23
+   Duration  506ms (transform 190ms, setup 0ms, import 304ms, tests 82ms, environment 0ms)
+
